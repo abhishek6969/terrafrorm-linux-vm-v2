@@ -15,7 +15,7 @@ Terraform module that provisions an Azure Linux Virtual Machine with supporting 
 
 ```hcl
 module "linux_vm" {
-  source = "git::https://<YOUR_REPO_URL>.git?ref=main"
+  source = "<your module path/link>"
 
   resource_group_name          = "rg-myapp-prod"
   location                     = "germanywestcentral"
